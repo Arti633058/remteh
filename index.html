@@ -3,84 +3,109 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Ремонт бытовой техники в Екатеринбурге — РемТехСервис</title>
-<meta name="description" content="Срочный ремонт стиральных машин и холодильников на дому в Екатеринбурге за 1 час.">
-<script type="application/ld+json">
-{"@context":"https://schema.org","@type":"LocalBusiness","name":"РемТехСервис","telephone":"+7 (900) 123-45-67","address":{"@type":"PostalAddress","addressLocality":"Екатеринбург","streetAddress":"пр. Ленина, 45"}}
-</script>
+<title>Генератор новогодних поздравлений с 2027 годом</title>
 <style>
 *{box-sizing:border-box;margin:0;padding:0;font-family:sans-serif}
-body{background:#f3f4f6;color:#1f2937;padding:15px}
-.box{max-width:600px;margin:0 auto;background:#fff;padding:20px;border-radius:12px;box-shadow:0 4px 12px rgba(0,0,0,.08)}
-h1{font-size:24px;margin-bottom:10px;color:#111827}
-h2{font-size:18px;margin:20px 0 10px}
-p{margin-bottom:15px;color:#4b5563;font-size:15px}
-.btn{display:block;width:100%;padding:12px;border:none;border-radius:8px;font-size:16px;font-weight:700;cursor:pointer;text-align:center;text-decoration:none;margin-bottom:10px}
-.blue{background:#2563eb;color:#fff}
-.outline{background:#eff6ff;color:#2563eb;border:2px solid #2563eb}
-.tg{background:#0088cc;color:#fff}
-input,select{width:100%;padding:12px;margin-bottom:10px;border:1px solid #d1d5db;border-radius:8px;font-size:15px}
-.hidden{display:none}
-.ok{background:#dcfce7;color:#166534;padding:12px;border-radius:8px;font-weight:600;margin-top:10px}
-.price-row{display:flex;justify-content:space-between;padding:10px 0;border-bottom:1px solid #e5e7eb;font-size:14px}
+body{background:linear-gradient(135deg,#0f172a,#1e3a8a);color:#1e293b;min-height:100vh;padding:20px 15px}
+.card{max-width:580px;margin:0 auto;background:#fff;padding:24px;border-radius:16px;box-shadow:0 15px 35px rgba(0,0,0,.3);border:2px solid #fbbf24}
+.badge{display:inline-block;background:#dc2626;color:#fff;font-size:12px;font-weight:700;padding:5px 12px;border-radius:20px;margin-bottom:10px}
+h1{font-size:24px;margin-bottom:8px;color:#0f172a}
+.sub{font-size:14px;color:#475569;margin-bottom:18px}
+label{display:block;font-size:14px;font-weight:600;margin-bottom:5px}
+input,select{width:100%;padding:11px;margin-bottom:14px;border:1.5px solid #cbd5e1;border-radius:8px;font-size:15px}
+.btn{display:block;width:100%;padding:13px;border:none;border-radius:8px;font-size:16px;font-weight:700;cursor:pointer;text-align:center;text-decoration:none}
+.btn-gen{background:#dc2626;color:#fff;margin-bottom:18px}
+.res{background:#f8fafc;border:1.5px dashed #94a3b8;border-radius:10px;padding:15px;margin-bottom:14px}
+.txt{font-size:15px;line-height:1.5;margin-bottom:10px}
+.tags{font-size:13px;color:#2563eb;font-weight:600}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.btn-copy{background:#16a34a;color:#fff}
+.btn-tg{background:#0088cc;color:#fff}
 </style>
 </head>
 <body>
-<div class="box">
-  <h1>Ремонт бытовой техники в Екатеринбурге</h1>
-  <p>Выезд мастера на дом за 45 минут. Бесплатная диагностика и гарантия до 2 лет.</p>
-  
-  <button id="phone-btn" class="btn outline">Показать номер телефона</button>
-  <a id="phone-link" href="tel:+79001234567" class="btn outline hidden">+7 (900) 123-45-67</a>
-  <a href="https://t.me" target="_blank" class="btn tg">Написать в Telegram</a>
-
-  <h2>Вызвать мастера</h2>
-  <form id="lead-form">
-    <select id="tech" required>
-      <option value="">Выберите технику...</option>
-      <option value="washing">Стиральная машина</option>
-      <option value="fridge">Холодильник</option>
-    </select>
-    <input type="tel" placeholder="+7 (___) ___-__-__" required>
-    <button type="submit" class="btn blue">Оставить заявку</button>
-  </form>
-  <div id="msg-ok" class="ok hidden">Заявка принята! Мастер перезвонит через 3 минуты.</div>
-
-  <h2>Калькулятор цены</h2>
-  <select id="c-type">
-    <option value="1200">Стиральная машина — 1 200 ₽</option>
-    <option value="1500">Холодильник — 1 500 ₽</option>
+<div class="card">
+  <span class="badge">🎄 С Наступающим 2027 годом!</span>
+  <h1>Генератор новогодних поздравлений</h1>
+  <p class="sub">Выберите получателя и стиль, чтобы создать поздравление с хэштегами.</p>
+  <label>Имя (необязательно):</label>
+  <input type="text" id="name" placeholder="Например: Алексей, Анна">
+  <label>Кому:</label>
+  <select id="who">
+    <option value="friend">Другу или подруге</option>
+    <option value="family">Родным и близким</option>
+    <option value="colleague">Коллегам</option>
+    <option value="love">Любимому человеку</option>
   </select>
-  <select id="c-fast">
-    <option value="0">Обычный выезд (+0 ₽)</option>
-    <option value="500">Срочный выезд (+500 ₽)</option>
+  <label>Стиль:</label>
+  <select id="style">
+    <option value="warm">Душевное</option>
+    <option value="funny">С юмором</option>
+    <option value="short">Короткое</option>
   </select>
-  <button id="c-btn" class="btn blue">Рассчитать</button>
-  <p>Итого: <strong id="c-res">1 200 ₽</strong></p>
-
-  <h2>Популярные услуги</h2>
-  <div class="price-row"><span>Замена насоса стиральной машины</span><strong>1 400 ₽</strong></div>
-  <div class="price-row"><span>Заправка холодильника фреоном</span><strong>2 500 ₽</strong></div>
+  <button id="gen" class="btn btn-gen">✨ Сгенерировать</button>
+  <div class="res">
+    <div id="txt" class="txt">С наступающим Новым 2027 годом! Пусть в доме всегда царят уют, тепло и смех, а каждый день приносит добрые новости и исполнение желаний!</div>
+    <div id="tags" class="tags">#СНовымГодом2027 #НовыйГод #СчастьяВНовомГоду</div>
+  </div>
+  <div class="grid">
+    <button id="copy" class="btn btn-copy">📋 Копировать</button>
+    <a id="tg" href="#" target="_blank" class="btn btn-tg">✈️ В Telegram</a>
+  </div>
 </div>
-
 <script>
 window.dataLayer = window.dataLayer || [];
-document.getElementById('phone-btn').onclick = function() {
-  this.classList.add('hidden');
-  document.getElementById('phone-link').classList.remove('hidden');
-  window.dataLayer.push({'event': 'phone_revealed'});
+const db = {
+  friend: {
+    warm: ["{n}С Новым 2027 годом! Желаю крутых возможностей, верных друзей рядом и ярких путешествий. Пусть все задуманное сбывается легко!"],
+    funny: ["{n}С Новым 2027 годом! Пусть зарплата растет быстрее цен, а в холодильнике всегда лежит запас мандаринов и хорошего настроения!"],
+    short: ["{n}С Новым 2027 годом! Здоровья, драйва, больших побед и отличного настроения! 🎄✨"]
+  },
+  family: {
+    warm: ["{n}С Новым 2027 годом! Будьте здоровы и счастливы. Пусть в доме всегда звучит смех, царят гармония и тепло семейного очага!"],
+    funny: ["{n}С 2027 годом! Желаю, чтобы оливье не заканчивалось, здоровье было как у космонавта, а поводов для улыбок было больше, чем снежинок!"],
+    short: ["{n}С Новым 2027 годом! Крепкого здоровья, мира, тепла и благополучия нашей семье! ❤️🎄"]
+  },
+  colleague: {
+    warm: ["{n}Поздравляю с Новым 2027 годом! Желаю интересных задач, профессионального роста, стабильности и больших успехов во всех проектах!"],
+    funny: ["{n}С Новым 2027 годом! Пусть дедлайны сами сдвигаются на попозже, задачи решаются в один клик, а премии приходят чаще сообщений в чате!"],
+    short: ["{n}С Новым 2027 годом! Успешных проектов, стабильного роста и легких рабочих будней! 🎄💼"]
+  },
+  love: {
+    warm: ["{n}С Новым 2027 годом! Пусть этот год подарит нам еще больше нежности, общих мечтаний и счастливых моментов вдвоем!"],
+    funny: ["{n}С 2027 годом! Обещаю в новом году любить тебя еще сильнее, меньше спорить и чаще радовать сюрпризами. С праздником!"],
+    short: ["{n}С Новым 2027 годом! Люблю тебя и желаю нам самого волшебного и счастливого года! ❤️✨"]
+  }
 };
-document.getElementById('lead-form').onsubmit = function(e) {
-  e.preventDefault();
-  this.classList.add('hidden');
-  document.getElementById('msg-ok').classList.remove('hidden');
-  window.dataLayer.push({'event': 'lead_form_submitted'});
+const tgTags = {
+  friend: "#СНовымГодом2027 #Друзьям #УдачиВ2027",
+  family: "#СНовымГодом2027 #Семья #ТеплоИУют",
+  colleague: "#СНовымГодом2027 #Коллегам #НовыхПобед",
+  love: "#СНовымГодом2027 #Любовь #ВместеВ2027"
 };
-document.getElementById('c-btn').onclick = function() {
-  var sum = Number(document.getElementById('c-type').value) + Number(document.getElementById('c-fast').value);
-  document.getElementById('c-res').textContent = sum + ' ₽';
-  window.dataLayer.push({'event': 'calculator_used', 'sum': sum});
+function updTg() {
+  const t = document.getElementById('txt').textContent + "\n\n" + document.getElementById('tags').textContent;
+  document.getElementById('tg').href = "https://t.me" + encodeURIComponent(location.href) + "&text=" + encodeURIComponent(t);
+}
+document.getElementById('gen').onclick = function() {
+  const n = document.getElementById('name').value.trim();
+  const w = document.getElementById('who').value;
+  const s = document.getElementById('style').value;
+  const raw = db[w][s][0];
+  document.getElementById('txt').textContent = raw.replace("{n}", n ? n + ", " : "");
+  document.getElementById('tags').textContent = tgTags[w];
+  document.getElementById('copy').textContent = "📋 Копировать";
+  updTg();
+  window.dataLayer.push({'event': 'greeting_generated'});
 };
+document.getElementById('copy').onclick = function() {
+  const t = document.getElementById('txt').textContent + "\n\n" + document.getElementById('tags').textContent;
+  navigator.clipboard.writeText(t).then(() => {
+    this.textContent = "✅ Скопировано!";
+    window.dataLayer.push({'event': 'greeting_copied'});
+  });
+};
+updTg();
 </script>
 </body>
 </html>
